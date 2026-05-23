@@ -9,6 +9,8 @@ import SwiftUI
 
 @main
 struct SwiftAiDemoApp: App {
+    @State private var flavorForgeViewModel = FlavorForgeViewModel()
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
